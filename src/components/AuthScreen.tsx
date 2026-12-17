@@ -117,7 +117,7 @@ export function AuthScreen({
         <p className="lobby__lede">
           {step === 'email'
             ? 'Te enviamos un código de 6 dígitos. Sin contraseña.'
-            : `Código enviado a ${email}. En local, míralo en los logs del API.`}
+            : `Código enviado a ${email}. Revisa tu bandeja de entrada (y spam). Si no llega y estás en local sin SMTP, el código puede estar en los logs del API.`}
         </p>
       </header>
 
